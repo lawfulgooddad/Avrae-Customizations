@@ -1,4 +1,4 @@
-Find Steed - `!summon steed <type> [args]`
+Find Steed (5.5E/2024 Edition) - `!summon steed <type> [args]`
 
 **Types**
 `celestial`
